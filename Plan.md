@@ -14,12 +14,12 @@
 ## 3rd Iteration
 |Date|milestones| Description |
 |:----------:|:-------------:|:------:|
-08/11/2018-14/11/2018|Dealing with the purchased method|For the marketing website there must me the purchased method for the user which can be any way depends on the demand of the users|
+08/11/2018-21/11/2018|Implement snipping tools and purchase method|For the marketing website there must me the purchased method for the user which can be any way depends on the demand of the users / snipping tools for preventing scrape off price |
 
 ## 4th Iteration
 |Date|milestones| Description |
 |:----------:|:-------------:|:------:|
-14/11/2018-21/11/2018|Do some improvement of our web application and also testing every things|Improvement field for our application before launching |
+21/11/2018-28/11/2018|Connect with hosting server|Let the users use beta version of our application to test if anything right or something to improve |
 
 ## 5th Iteration
 |Date|milestones| Description |
